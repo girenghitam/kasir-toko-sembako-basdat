@@ -6,6 +6,8 @@ Proyek Basis Data Terintegrasi. Isinya database MySQL untuk kasir toko sembako d
 Anggota kelompok:
 
 - I Ketut Yogi Apriana Merta (2515101024)
+- Gede Maha Pradipta Senjaya (2515101001)
+- Rosen Pardingatan Sitinjak (2515101083)
 
 Repository ini diunggah oleh Yogi.
 
