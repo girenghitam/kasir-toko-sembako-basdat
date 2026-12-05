@@ -9,7 +9,7 @@ Anggota kelompok:
 - Gede Maha Pradipta Senjaya (2515101001)
 - Rosen Pardingatan Sitinjak (2515101083)
 
-Repository ini diunggah oleh Rosen.
+Repository ini diunggah oleh Yogi.
 
 ## Isi folder
 
